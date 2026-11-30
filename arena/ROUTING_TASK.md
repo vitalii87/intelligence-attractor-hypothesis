@@ -47,6 +47,23 @@ These generators and controls are public. Nothing here is claimed to be a hidden
 selection suite or holdout, and no secret cases are committed. No benchmark suite
 has been opened or silently added to an existing experiment.
 
+## Offline evaluation of frozen cases
+
+Save a JSON object mapping case IDs to case objects from `case.as_dict()`. Save
+a separate answers object mapping the same IDs to candidate paths or explicit
+`null` claims of unreachability. From `arena/` with `PYTHONPATH=src` or with Arena
+installed, run:
+
+```text
+python -m iah_arena.tasks.routing_suite suite.json answers.json
+```
+
+The JSON report includes a canonical suite hash, case hashes, submitted paths
+and per-case scores. Coverage, valid answers and optima are counted separately
+for reachable and unreachable cases. An omitted answer has no numeric quality.
+An explicit `null` is scored against the oracle. Duplicate JSON keys and
+unknown answer IDs are rejected. The command evaluates saved data offline.
+
 ## Remaining work before agent experiments
 
 1. Define the candidate process interface and connect a TaskAdapter and CLI config.
