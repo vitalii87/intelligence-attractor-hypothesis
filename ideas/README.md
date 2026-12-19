@@ -43,6 +43,10 @@ Older labels such as D1, R1, U1, and U2 may remain useful within these specializ
 
 [Speculative Limits](speculative-limits.md) preserves conjectures about absolute physical realization, relativistic global policies, objective convergence, and theological interpretation. These claims are not consequences of the canonical scientific hypothesis and must not be used to protect it from negative evidence.
 
+## Appendix F (discussion draft)
+
+[Dynamic Optimality and the Moving Intelligence Attractor](dynamic-optimality-and-the-moving-intelligence-attractor.md) examines when agents deliberate, act, or redesign themselves. A finite example separates functional narrowing from origin attenuation. The draft also proposes a test of recurrent convergence.
+
 ## Exploratory Future Extensions
 
 [Exploratory Future Extensions](exploratory/README.md) preserves possible continuations beyond the present scope of IAH, including Constraint-Driven Adaptive Convergence and Adaptive Dominance and Constraint Capture. These are not components, predictions, or supporting premises of canonical IAH and remain outside the current empirical program.

@@ -54,6 +54,7 @@ The publication text and its five appendices are licensed under [CC BY-NC 4.0](p
 - [Relational Narrowing and Strong Functional Uniqueness](ideas/relational-narrowing-and-strong-functional-uniqueness.md)
 - [Related Work Map](ideas/related-work.md)
 - [Speculative Limits](ideas/speculative-limits.md)
+- [Appendix F — Dynamic Optimality and the Moving Intelligence Attractor](ideas/dynamic-optimality-and-the-moving-intelligence-attractor.md) (discussion draft)
 
 The [theory map](ideas/README.md) explains how these documents relate to the canonical statement. Supporting documents develop particular arguments; they do not replace or silently redefine the flagship theory.
 
